@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Harry 👋
 
-<!--
-**QAPro6/QAPro6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- 🎯 QA Engineer transitioning to Web3
+- 🔭 Currently building a Web3 wallet testing portfolio
+- 💼 [N] years of experience in test automation & framework development
+- 📫 Reach me at: [你的邮箱]
 
-Here are some ideas to get you started:
+## Technical Skills
+| Category | Skills |
+|----------|--------|
+| Test Automation | Playwright, Selenium, API Testing |
+| Languages | Python, JavaScript |
+| CI/CD & Tools | Git, GitHub Actions |
+| Web3 (Learning) | Wallet Testing, Smart Contract Basics, ECDSA |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm Working On
+- 🛠️ Building test cases for Web3 wallet functionalities
+- 📝 Documenting Web3 QA best practices
+- 🔒 Studying wallet security & key management
+
+## Web3 Learning Path
+- [x] Wallet fundamentals (private key, public key, address, seed phrase)
+- [x] ECDSA signature & verification
+- [ ] Smart contract testing with Hardhat
+- [ ] dApp interaction & transaction testing
+- [ ] DeFi protocol testing
+
+## Let's Connect
+- 💼 [LinkedIn](你的LinkedIn链接)
+- 🐦 [Twitter/X](你的X链接)
